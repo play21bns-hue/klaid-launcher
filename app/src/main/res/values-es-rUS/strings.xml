@@ -54,7 +54,7 @@
     <string name="system_default">Sistema</string>
     <string name="dark">Oscuro</string>
     <string name="light">Claro</string>
-    <string name="welcome_to_klaid_settings">¡Bienvenido a la configuración!
+    <string name="welcome_to_olauncher_settings">¡Bienvenido a la configuración!
         \n\nRecuerda, si tienes alguna pregunta, nuestra página Acerca de tiene la respuesta.</string>
     <string name="rate_us_message">Hola, no volverá a ver este mensaje.\n\nSi Klaid le está resultando útil, ¿podría dejarnos una reseña de 5 estrellas? Significaría muchísimo para nosotros. ¡Gracias!</string>
     <string name="share_message">¡Necesitamos su ayuda! Creemos que todos deberían conocer Klaid y sus beneficios, pero no podemos hacerlo solos.\n\n¿Podría compartir Klaid con sus amigos, familiares y seguidores? ¡Gracias por su apoyo! ❤</string>
@@ -66,8 +66,8 @@
     <string name="pro_message">Klaid también tiene una versión pro llamada Pro Launcher. Tiene funciones adicionales como clima, widgets, fuentes, carpetas, fondos AMOLED, etc.\n\nTambién es la mejor manera de apoyar a los desarrolladores de Klaid. ¡Échele un vistazo!</string>
     <string name="wallpaper_message">Klaid ofrece hermosos fondos de pantalla nuevos a diario. Dele un nuevo look a su pantalla de inicio cada día, ¡gratis!\n\n¿Quiere probarlo?</string>
     <string name="accessibility_service_description">El permiso de accesibilidad es necesario para habilitar el gesto de doble toque para bloquear. Ningún dato obtenido por Klaid a través de este servicio saldrá de su dispositivo.</string>
-    <string name="support_klaid_for_free">Apoye Klaid de forma gratuita utilizando nuestro enlace de afiliado de Amazon.</string>
-    <string name="support_klaid_message">Cada vez que compre algo usando nuestro enlace, obtenemos una pequeña comisión. Por favor, guarde el enlace y úselo cada vez que compre en línea. ¡Gracias!</string>
+    <string name="support_olauncher_for_free">Apoye Klaid de forma gratuita utilizando nuestro enlace de afiliado de Amazon.</string>
+    <string name="support_olauncher_message">Cada vez que compre algo usando nuestro enlace, obtenemos una pequeña comisión. Por favor, guarde el enlace y úselo cada vez que compre en línea. ¡Gracias!</string>
     <string name="open">Abrir enlace</string>
     <string name="copy">Copiar</string>
     <string name="close">Cerrar</string>
@@ -78,7 +78,7 @@
     <string name="date_only">Sólo fecha</string>
     <string name="bottom_on">Abajo: Sí</string>
     <string name="bottom_off">Abajo: No</string>
-    <string name="please_set_klaid_as_default_first">Por favor, primero configure Klaid como su lanzador principal</string>
+    <string name="please_set_olauncher_as_default_first">Por favor, primero configure Klaid como su lanzador principal</string>
     <string name="affiliate">Afiliado</string>
     <string name="tip_start_typing_for_rename">Consejo: Comience a escribir para poder RENOMBRAR la aplicación</string>
     <string name="hidden_apps_message">Nota: Toque \'Klaid\' en la parte superior de esta página de Configuración para encontrar sus aplicaciones ocultas.\n\nMás detalles disponibles en nuestra página Acerca de.</string>
@@ -112,14 +112,14 @@
     <string name="swipe_left_app_disabled">Deslizar a la izquierda - Desactivado</string>
     <string name="swipe_right_app_disabled">Deslizar a la derecha - Desactivado</string>
     <string name="your_wallpaper_will_update_shortly">El fondo de pantalla se actualizará en breve</string>
-    <string name="klaid_is_not_default_launcher">Klaid no es el lanzador principal. La actualización diaria del fondo de pantalla puede fallar.</string>
+    <string name="olauncher_is_not_default_launcher">Klaid no es el lanzador principal. La actualización diaria del fondo de pantalla puede fallar.</string>
     <string name="long_press_to_enable">Mantenga presionado para habilitar</string>
     <string name="no_hidden_apps">Sin aplicaciones ocultas</string>
     <string name="hidden_apps">Aplicaciones ocultas</string>
     <string name="adapter_show">Mostrar</string>
     <string name="adapter_hide">Ocultar</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">¿Está usando su teléfono, o el teléfono lo usa a usted?</string>
-    <string name="about_klaid">Acerca de y preguntas frecuentes</string>
+    <string name="about_olauncher">Acerca de y preguntas frecuentes</string>
     <string name="learn_more">Más información</string>
     <string name="screen_time">Tiempo de pantalla</string>
     <string name="did_you_know">¿Lo sabía?</string>

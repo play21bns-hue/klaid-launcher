@@ -53,7 +53,7 @@
     <string name="system_default">Sustav</string>
     <string name="dark">Tamna</string>
     <string name="light">Svijetla</string>
-    <string name="welcome_to_klaid_settings">Dobrodošli u postavke!
+    <string name="welcome_to_olauncher_settings">Dobrodošli u postavke!
         \n\nZapamtite, ako imate bilo kakvih pitanja, naša stranica O nama ima odgovor.</string>
     <string name="rate_us_message">Bok, ovu poruku više nećete vidjeti.\n\nAko vam je Klaid koristan, možete li nam ostaviti recenziju s 5 zvjezdica? To bi nam jako puno značilo. Hvala!</string>
     <string name="share_message">Trebamo vašu pomoć! Vjerujemo da bi svi trebali znati za Klaid i njegove prednosti, ali ne možemo to sami.\n\nMožete li podijeliti Klaid sa svojim prijateljima, obitelji i pratiteljima? Hvala na podršci! ❤</string>
@@ -68,8 +68,8 @@
     <string name="wallpaper_message">Klaid nudi predivne nove pozadine svaki dan. Daj svom početnom ekranu svjež izgled svaki dan, besplatno!
         \n\nŽeliš li isprobati?</string>
     <string name="accessibility_service_description">Dozvola pristupačnosti potrebna je za omogućavanje geste dvostrukog dodira za zaključavanje. Nikakvi podaci koje Klaid prikupi putem ove usluge neće napustiti vaš uređaj.</string>
-    <string name="support_klaid_for_free">Besplatno podrži Klaid korištenjem naše sponzorske poveznice za Amazon.</string>
-    <string name="support_klaid_message">Svaki puta kada kupiš nešto pomoću naše poveznice, mi primimo malu naknadu. Molimo spremi poveznicu i koristi ju svaki puta kada kupuješ online.\nHvala ti!</string>
+    <string name="support_olauncher_for_free">Besplatno podrži Klaid korištenjem naše sponzorske poveznice za Amazon.</string>
+    <string name="support_olauncher_message">Svaki puta kada kupiš nešto pomoću naše poveznice, mi primimo malu naknadu. Molimo spremi poveznicu i koristi ju svaki puta kada kupuješ online.\nHvala ti!</string>
     <string name="open">Otvori poveznicu</string>
     <string name="copy">Kopiraj</string>
     <string name="close">Zatvori</string>
@@ -80,7 +80,7 @@
     <string name="date_only">Samo datum</string>
     <string name="bottom_on">Dno: uklj.</string>
     <string name="bottom_off">Dno: isklj.</string>
-    <string name="please_set_klaid_as_default_first">Prvo postavite Klaid kao zadani pokretač</string>
+    <string name="please_set_olauncher_as_default_first">Prvo postavite Klaid kao zadani pokretač</string>
     <string name="affiliate">Sponzorstvo</string>
     <string name="tip_start_typing_for_rename">Savjet: počni pisati za opciju preimenovanja aplikacija</string>
     <string name="hidden_apps_message">Napomena: Dodirnite \'Klaid\' na vrhu ove stranice postavki da biste pronašli svoje skrivene aplikacije.\n\nViše detalja dostupno je na našoj stranici Informacije.</string>
@@ -120,14 +120,14 @@
     <string name="swipe_left_app_disabled">Aplikacija za lijevi potez onemogućena</string>
     <string name="swipe_right_app_disabled">Aplikacija za desni potez onemogućena</string>
     <string name="your_wallpaper_will_update_shortly">Vaša pozadina će se uskoro ažurirati</string>
-    <string name="klaid_is_not_default_launcher">Klaid nije zadani. Ažuriranje pozadine neće uspjeti.</string>
+    <string name="olauncher_is_not_default_launcher">Klaid nije zadani. Ažuriranje pozadine neće uspjeti.</string>
     <string name="long_press_to_enable">Dugo pritisnite za omogućavanje</string>
     <string name="no_hidden_apps">Nema skrivenih aplikacija</string>
     <string name="hidden_apps">Skrivene aplikacije</string>
     <string name="adapter_show">Prikaži</string>
     <string name="adapter_hide">Sakrij</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">Koristite li svoj telefon ili vaš telefon koristi vas?</string>
-    <string name="about_klaid">O Klaid-u i ČPP</string>
+    <string name="about_olauncher">O Klaid-u i ČPP</string>
     <string name="alignment_changed">Poravnanje promijenjeno ✅</string>
     <string name="home_screen">Početni ekran</string>
     <string name="hey">Bok</string>

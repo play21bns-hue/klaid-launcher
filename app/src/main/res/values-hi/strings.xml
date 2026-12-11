@@ -53,7 +53,7 @@
     <string name="system_default">सिस्टम</string>
     <string name="dark">डार्क</string>
     <string name="light">लाइट</string>
-    <string name="welcome_to_klaid_settings">सेटिंग्स में आपका स्वागत है!
+    <string name="welcome_to_olauncher_settings">सेटिंग्स में आपका स्वागत है!
         \n\nयाद रखें, अगर आपके कोई सवाल हैं, तो हमारे About पेज पर जवाब मिलेगा।</string>
     <string name="rate_us_message">नमस्ते, आपको यह मैसेज दोबारा नहीं दिखेगा।
         \n\nअगर आपको Klaid उपयोगी लग रहा है, तो कृपया 5-स्टार रिव्यू दें? इसका हमारे लिए बहुत मतलब होगा। धन्यवाद!</string>
@@ -69,8 +69,8 @@
     <string name="wallpaper_message">Klaid हर रोज़ मुफ़्त में खूबसूरत नए वॉलपेपर देता है। अपनी होम स्क्रीन को हर दिन एक नया लुक दें, बिल्कुल मुफ़्त!
         \n\nक्या आप इसे आज़माना चाहेंगे?</string>
     <string name="accessibility_service_description">डबल टैप से लॉक करने वाले जेस्चर को चालू करने के लिए एक्सेसिबिलिटी परमिशन ज़रूरी है। इस सर्विस के ज़रिए Klaid द्वारा प्राप्त कोई भी डेटा आपकी डिवाइस से बाहर नहीं जाता।</string>
-    <string name="support_klaid_for_free">हमारे Amazon अफिलिएट लिंक का उपयोग करके मुफ़्त में Klaid को सपोर्ट करें।</string>
-    <string name="support_klaid_message">जब भी आप हमारे लिंक से कुछ खरीदते हैं, हमें थोड़ा कमीशन मिलता है। कृपया लिंक सेव करें और जब भी ऑनलाइन शॉपिंग करें, इसका उपयोग करें।\nधन्यवाद!</string>
+    <string name="support_olauncher_for_free">हमारे Amazon अफिलिएट लिंक का उपयोग करके मुफ़्त में Klaid को सपोर्ट करें।</string>
+    <string name="support_olauncher_message">जब भी आप हमारे लिंक से कुछ खरीदते हैं, हमें थोड़ा कमीशन मिलता है। कृपया लिंक सेव करें और जब भी ऑनलाइन शॉपिंग करें, इसका उपयोग करें।\nधन्यवाद!</string>
     <string name="open">लिंक खोलें</string>
     <string name="copy">कॉपी करें</string>
     <string name="close">बंद करें</string>
@@ -81,7 +81,7 @@
     <string name="date_only">सिर्फ़ दिनांक</string>
     <string name="bottom_on">नीचे: चालू</string>
     <string name="bottom_off">नीचे: बंद</string>
-    <string name="please_set_klaid_as_default_first">कृपया पहले Klaid को डिफ़ॉल्ट सेट करें</string>
+    <string name="please_set_olauncher_as_default_first">कृपया पहले Klaid को डिफ़ॉल्ट सेट करें</string>
     <string name="affiliate">अफिलिएट</string>
     <string name="tip_start_typing_for_rename">टिप: ऐप का नाम बदलने के विकल्प के लिए टाइप करना शुरू करें</string>
     <string name="hidden_apps_message">नोट: अपनी छिपी हुई ऐप्स ढूंढने के लिए इस Settings पेज के ऊपर \'Klaid\' पर टैप करें।\n\nअधिक जानकारी हमारे About पेज पर उपलब्ध है।</string>
@@ -115,14 +115,14 @@
     <string name="swipe_left_app_disabled">बाएँ स्वाइप ऐप बंद किया गया</string>
     <string name="swipe_right_app_disabled">दाएँ स्वाइप ऐप बंद किया गया</string>
     <string name="your_wallpaper_will_update_shortly">आपका वॉलपेपर जल्द ही अपडेट होगा</string>
-    <string name="klaid_is_not_default_launcher">Klaid डिफ़ॉल्ट नहीं है। वॉलपेपर अपडेट विफल हो जाएगा।</string>
+    <string name="olauncher_is_not_default_launcher">Klaid डिफ़ॉल्ट नहीं है। वॉलपेपर अपडेट विफल हो जाएगा।</string>
     <string name="long_press_to_enable">चालू करने के लिए लॉन्ग प्रेस करें</string>
     <string name="no_hidden_apps">कोई छिपी हुई ऐप्स नहीं</string>
     <string name="hidden_apps">छिपी हुई ऐप्स</string>
     <string name="adapter_show">दिखाएं</string>
     <string name="adapter_hide">छुपाएं</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">क्या आप अपना फ़ोन इस्तेमाल कर रहे हैं, या फ़ोन आपको इस्तेमाल कर रहा है?</string>
-    <string name="about_klaid">जानकारी और सामान्य प्रश्न</string>
+    <string name="about_olauncher">जानकारी और सामान्य प्रश्न</string>
     <string name="screen_time">स्क्रीन टाइम</string>
     <string name="learn_more">और जानें</string>
     <string name="did_you_know">क्या आप जानते हैं?</string>

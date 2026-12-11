@@ -54,7 +54,7 @@
     <string name="system_default">Системна</string>
     <string name="dark">Темна</string>
     <string name="light">Світла</string>
-    <string name="welcome_to_klaid_settings">Ласкаво просимо до налаштувань!\n\nПам\'ятайте: якщо у вас є питання, відповідь є на нашій сторінці «Про додаток».</string>
+    <string name="welcome_to_olauncher_settings">Ласкаво просимо до налаштувань!\n\nПам\'ятайте: якщо у вас є питання, відповідь є на нашій сторінці «Про додаток».</string>
     <string name="rate_us_message">Вітаємо, ви більше не побачите це повідомлення.\n\nЯкщо Klaid вам корисний, чи не могли б ви залишити відгук із 5 зірками? Для нас це дуже багато значить. Дякуємо!</string>
     <string name="share_message">Нам потрібна ваша допомога! Ми вважаємо, що кожен має знати про Klaid та його переваги, але самотужки нам не впоратися.\n\nЧи не могли б ви поділитися Klaid із друзями, родиною та підписниками? Дякуємо за підтримку! ❤</string>
     <string name="keyboard_message">Привіт, клавіатура - це найшвидший спосіб знайти та запустити програми в Klaid. Чи можемо ми попросити вас залишити це увімкненим ще на кілька днів, а потім прийняти рішення?
@@ -68,8 +68,8 @@
     <string name="wallpaper_message">Klaid пропонує красиві нові шпалери щодня. Дайте вашому головному екрану новий вигляд кожного дня, безкоштовно!
         \n\nХочете спробувати?</string>
     <string name="accessibility_service_description">Дозвіл спеціальних можливостей потрібен, щоб увімкнути жест подвійного торкання для блокування. Будь-які дані, отримані Klaid через цей сервіс, не залишать ваш пристрій.</string>
-    <string name="support_klaid_for_free">Підтримайте Klaid безкоштовно, використовуючи наше партнерське посилання Amazon.</string>
-    <string name="support_klaid_message">Щоразу, коли ви купуєте щось за нашим посиланням, ми отримуємо невелику комісію. Будь ласка, збережіть посилання та використовуйте його для здійснення покупок в Інтернеті.\nСпасибі!</string>
+    <string name="support_olauncher_for_free">Підтримайте Klaid безкоштовно, використовуючи наше партнерське посилання Amazon.</string>
+    <string name="support_olauncher_message">Щоразу, коли ви купуєте щось за нашим посиланням, ми отримуємо невелику комісію. Будь ласка, збережіть посилання та використовуйте його для здійснення покупок в Інтернеті.\nСпасибі!</string>
     <string name="open">Відкрити посилання</string>
     <string name="copy">Копіювати</string>
     <string name="close">Закрити</string>
@@ -80,7 +80,7 @@
     <string name="date_only">Тільки дата</string>
     <string name="bottom_on">Внизу: Увімк.</string>
     <string name="bottom_off">Внизу: Вимк.</string>
-    <string name="please_set_klaid_as_default_first">Спочатку встановіть Klaid як стандартний лаунчер.</string>
+    <string name="please_set_olauncher_as_default_first">Спочатку встановіть Klaid як стандартний лаунчер.</string>
     <string name="affiliate">Партнер</string>
     <string name="tip_start_typing_for_rename">Порада: почніть вводити текст, щоб перейменувати програму.</string>
     <string name="hidden_apps_message">Примітка: натисніть «Klaid» у верхній частині сторінки налаштувань, щоб знайти приховані додатки.\n\nДокладніша інформація доступна на нашій сторінці «Про додаток».</string>
@@ -114,14 +114,14 @@
     <string name="swipe_left_app_disabled">Додаток для свайпу вліво вимкнено</string>
     <string name="swipe_right_app_disabled">Додаток для свайпу вправо вимкнено</string>
     <string name="your_wallpaper_will_update_shortly">Ваші шпалери незабаром оновляться</string>
-    <string name="klaid_is_not_default_launcher">Klaid не є стандартним лаунчером.\nЩоденне оновлення шпалер може завершитися помилкою.</string>
+    <string name="olauncher_is_not_default_launcher">Klaid не є стандартним лаунчером.\nЩоденне оновлення шпалер може завершитися помилкою.</string>
     <string name="long_press_to_enable">Натисніть та утримуйте, щоб увімкнути</string>
     <string name="no_hidden_apps">Немає прихованих додатків</string>
     <string name="hidden_apps">Приховані додатки</string>
     <string name="adapter_show">Показати</string>
     <string name="adapter_hide">Приховати</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">Ви користуєтеся своїм телефоном, чи ваш телефон використовує вас?</string>
-    <string name="about_klaid">Про додаток і FAQ</string>
+    <string name="about_olauncher">Про додаток і FAQ</string>
     <string name="learn_more">Дізнатися більше</string>
     <string name="screen_time">Час екрану</string>
     <string name="did_you_know">Чи знали ви?</string>

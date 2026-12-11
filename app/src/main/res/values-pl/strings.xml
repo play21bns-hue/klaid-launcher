@@ -18,7 +18,7 @@
     <string name="cool">Super!</string>
     <string name="tip_start_typing_for_rename">Wskazówka: zacznij pisać by zmienić nazwę aplikacji</string>
     <string name="your_wallpaper_will_update_shortly">Twoja tapeta zostanie wkrótce zaktualizowana</string>
-    <string name="klaid_is_not_default_launcher">Klaid nie jest domyślnym programem uruchamiającym. Codzienna aktualizacja tapety może się nie powieść.</string>
+    <string name="olauncher_is_not_default_launcher">Klaid nie jest domyślnym programem uruchamiającym. Codzienna aktualizacja tapety może się nie powieść.</string>
     <string name="long_press_to_enable">Naciśnij długo, aby włączyć</string>
     <string name="no_hidden_apps">Brak ukrytych aplikacji</string>
     <string name="hidden_apps">Ukryte aplikacje</string>
@@ -85,7 +85,7 @@
     <string name="system_default">System</string>
     <string name="dark">Ciemny</string>
     <string name="light">Jasny</string>
-    <string name="welcome_to_klaid_settings">Witamy w ustawieniach!
+    <string name="welcome_to_olauncher_settings">Witamy w ustawieniach!
         \n\nPamiętaj, jeśli masz jakiekolwiek pytania, nasza strona „O nas” ma odpowiedź.</string>
     <string name="rate_us_message">Cześć, nie zobaczysz już tej wiadomości.\n\nJeśli Klaid jest dla Ciebie przydatny, czy możesz zostawić ocenę 5 gwiazdek? Będzie to dla nas bardzo wiele znaczyć. Dziękujemy!</string>
     <string name="share_message">Potrzebujemy Twojej pomocy! Uważamy, że każdy powinien wiedzieć o Klaid i jego zaletach, ale sami nie damy rady.\n\nCzy możesz udostępnić Klaid swoim znajomym, rodzinie i obserwującym? Dziękujemy za wsparcie! ❤</string>
@@ -99,8 +99,8 @@
     <string name="wallpaper_message">Klaid oferuje piękne nowe tapety codziennie. Nadaj swojemu ekranowi głównemu świeży wygląd każdego dnia, za darmo!
         \n\nChcesz spróbować?</string>
     <string name="accessibility_service_description">Uprawnienie ułatwień dostępu jest wymagane, aby włączyć gest podwójnego dotknięcia do zablokowania. Żadne dane pozyskane przez Klaid za pośrednictwem tej usługi nie opuszczą Twojego urządzenia.</string>
-    <string name="support_klaid_for_free">Wesprzyj Klaid za darmo, korzystając z naszego linku afiliacyjnego Amazon.</string>
-    <string name="support_klaid_message">Za każdym razem, gdy kupujesz coś za pomocą naszego linku, otrzymujemy niewielką prowizję. Zapisz link i używaj go podczas zakupów online.\nDziękujemy!</string>
+    <string name="support_olauncher_for_free">Wesprzyj Klaid za darmo, korzystając z naszego linku afiliacyjnego Amazon.</string>
+    <string name="support_olauncher_message">Za każdym razem, gdy kupujesz coś za pomocą naszego linku, otrzymujemy niewielką prowizję. Zapisz link i używaj go podczas zakupów online.\nDziękujemy!</string>
     <string name="open">Otwórz łącze</string>
     <string name="copy">Kopiuj</string>
     <string name="close">Zamknij</string>
@@ -111,7 +111,7 @@
     <string name="date_only">Tylko data</string>
     <string name="bottom_on">Dół: wł.</string>
     <string name="bottom_off">Dół: wył.</string>
-    <string name="please_set_klaid_as_default_first">Najpierw ustaw Klaid jako domyślny program uruchamiający</string>
+    <string name="please_set_olauncher_as_default_first">Najpierw ustaw Klaid jako domyślny program uruchamiający</string>
     <string name="affiliate">Partner</string>
     <string name="app_not_found">Nie znaleziono aplikacji</string>
     <string name="unable_to_launch_app">Nie można uruchomić aplikacji</string>
@@ -121,7 +121,7 @@
     <string name="swipe_left_app_disabled">Gest Przesuń w lewo wyłączony</string>
     <string name="swipe_right_app_disabled">Gest Przesuń w prawo jest wyłączony</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">Czy używasz telefonu, czy telefon używa ciebie?</string>
-    <string name="about_klaid">O aplikacji i FAQ</string>
+    <string name="about_olauncher">O aplikacji i FAQ</string>
     <string name="screen_time">Czas ekranowy</string>
     <string name="learn_more">Dowiedz się więcej</string>
     <string name="did_you_know">Czy wiesz?</string>

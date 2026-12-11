@@ -54,7 +54,7 @@
     <string name="system_default">系統預設</string>
     <string name="dark">深色</string>
     <string name="light">淺色</string>
-    <string name="welcome_to_klaid_settings">歡迎使用設定頁面！\n\n如有任何疑問，請到 [關於與常見問題] 頁面尋找解答。</string>
+    <string name="welcome_to_olauncher_settings">歡迎使用設定頁面！\n\n如有任何疑問，請到 [關於與常見問題] 頁面尋找解答。</string>
     <string name="rate_us_message">嗨，這則訊息不會再顯示。\n\n如果覺得 Klaid 實用，能否給我們 5 星評價？這對我們意義重大，謝謝！</string>
     <string name="share_message">我們需要您的幫忙！我們相信每個人都應該知道 Klaid 及其優點，但只靠我們無法做到。\n\n能否和親朋好友及追蹤者分享 Klaid？感謝您的相挺！❤</string>
     <string name="keyboard_message">嗨，在 Klaid 中，使用鍵盤搜尋並開啟應用程式是最快的方式。可以請您先讓這項功能維持開啟幾天，再決定是否關閉嗎？\n\n選擇權一直都在您手上。</string>
@@ -63,8 +63,8 @@
     <string name="pro_message">Klaid 也有名為 Pro Launcher 的專業版，另外提供天氣、小工具、字型、資料夾、AMOLED 桌布等功能。\n\n這也是贊助 Klaid 開發人員最棒的方式，歡迎看看！</string>
     <string name="wallpaper_message">Klaid 每天都會提供精美的新桌布，免費讓主畫面天天煥然一新！\n\n想試試看嗎？</string>
     <string name="accessibility_service_description">必須啟用無障礙服務，才能使用 [輕觸兩下鎖定螢幕] 手勢。Klaid 透過這項服務取得的任何資料都不會離開裝置。</string>
-    <string name="support_klaid_for_free">使用 Amazon 聯盟行銷連結，不需額外花費也能贊助 Klaid。</string>
-    <string name="support_klaid_message">每次使用此連結購物，我們都會獲得一小筆佣金。請儲存連結，日後線上購物時使用。\n謝謝！</string>
+    <string name="support_olauncher_for_free">使用 Amazon 聯盟行銷連結，不需額外花費也能贊助 Klaid。</string>
+    <string name="support_olauncher_message">每次使用此連結購物，我們都會獲得一小筆佣金。請儲存連結，日後線上購物時使用。\n謝謝！</string>
     <string name="open">開啟連結</string>
     <string name="copy">複製</string>
     <string name="close">關閉</string>
@@ -75,7 +75,7 @@
     <string name="date_only">僅顯示日期</string>
     <string name="bottom_on">底部對齊：開啟</string>
     <string name="bottom_off">底部對齊：關閉</string>
-    <string name="please_set_klaid_as_default_first">請先將 Klaid 設為預設啟動器</string>
+    <string name="please_set_olauncher_as_default_first">請先將 Klaid 設為預設啟動器</string>
     <string name="affiliate">聯盟行銷</string>
     <string name="tip_start_typing_for_rename">提示：開始輸入即可使用應用程式的 [重新命名] 選項</string>
     <string name="hidden_apps_message">注意：輕觸此設定頁面頂端的 [Klaid]，即可找到隱藏的應用程式。\n\n如需更多詳細資料，請前往 [關於與常見問題] 頁面。</string>
@@ -109,14 +109,14 @@
     <string name="swipe_left_app_disabled">已停用向左滑動手勢</string>
     <string name="swipe_right_app_disabled">已停用向右滑動手勢</string>
     <string name="your_wallpaper_will_update_shortly">桌布即將更新</string>
-    <string name="klaid_is_not_default_launcher">Klaid 不是預設啟動器，桌布將無法更新。</string>
+    <string name="olauncher_is_not_default_launcher">Klaid 不是預設啟動器，桌布將無法更新。</string>
     <string name="long_press_to_enable">長按即可啟用</string>
     <string name="no_hidden_apps">沒有隱藏的應用程式</string>
     <string name="hidden_apps">隱藏的應用程式</string>
     <string name="adapter_show">顯示</string>
     <string name="adapter_hide">隱藏</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">是您在使用手機，還是手機在使用您？</string>
-    <string name="about_klaid">關於與常見問題</string>
+    <string name="about_olauncher">關於與常見問題</string>
     <string name="screen_time">螢幕使用時間</string>
     <string name="learn_more">進一步瞭解</string>
     <string name="did_you_know">您知道嗎？</string>

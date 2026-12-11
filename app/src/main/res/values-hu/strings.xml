@@ -53,7 +53,7 @@
     <string name="system_default">Rendszer</string>
     <string name="dark">Sötét</string>
     <string name="light">Világos</string>
-    <string name="welcome_to_klaid_settings">Üdvözöljük a beállításokban!
+    <string name="welcome_to_olauncher_settings">Üdvözöljük a beállításokban!
         \n\nNe feledje, ha bármilyen kérdése van, az „Rólunk” oldalunk tartalmazza a választ.</string>
     <string name="rate_us_message">Üdv, ezt az üzenetet nem fogja újra látni.\n\nHa hasznosnak találja az Klaid-t, kérjük, hagyjon nekünk 5 csillagos értékelést! Ez nagyon sokat jelentene nekünk. Köszönjük!</string>
     <string name="share_message">Szükségünk van a segítségére! Úgy gondoljuk, mindenkinek tudnia kellene az Klaid-ről és előnyeiről, de egyedül nem tudjuk elérni.\n\nMegosztaná az Klaid-t barátaival, családjával és követőivel? Köszönjük a támogatását! ❤</string>
@@ -69,8 +69,8 @@
     <string name="wallpaper_message">Az Klaid minden nap gyönyörű, új háttérképeket kínál, amelyekkel frissen tarthatja kezdőképernyőjét, ingyen!
         \n\nSzeretné kipróbálni?</string>
     <string name="accessibility_service_description">A kisegítő lehetőségek engedélye szükséges a dupla koppintás a lezáráshoz mozdulat engedélyezéséhez. Az Klaid által ezen a szolgáltatáson keresztül megszerzett adatok nem hagyják el a készüléket.</string>
-    <string name="support_klaid_for_free">Támogasson minket ingyenesen az Amazon affiliate linkünk használatával.</string>
-    <string name="support_klaid_message">Minden alkalommal, amikor vásárol valamit a linkünket használva, egy kis jutalékot kapunk. Kérjük, mentse el a linket, és használja fel, amikor csak online vásárol.
+    <string name="support_olauncher_for_free">Támogasson minket ingyenesen az Amazon affiliate linkünk használatával.</string>
+    <string name="support_olauncher_message">Minden alkalommal, amikor vásárol valamit a linkünket használva, egy kis jutalékot kapunk. Kérjük, mentse el a linket, és használja fel, amikor csak online vásárol.
         \n\nKöszönjük!</string>
     <string name="open">Link megnyitása</string>
     <string name="copy">Másolás</string>
@@ -82,7 +82,7 @@
     <string name="date_only">Csak dátum</string>
     <string name="bottom_on">Alsó: Be</string>
     <string name="bottom_off">Alsó: Ki</string>
-    <string name="please_set_klaid_as_default_first">Kérjük, először állítsa be az Klaid-t alapértelmezettként</string>
+    <string name="please_set_olauncher_as_default_first">Kérjük, először állítsa be az Klaid-t alapértelmezettként</string>
     <string name="affiliate">Affiliate</string>
     <string name="tip_start_typing_for_rename">Tipp: Kezdjen el gépelni az alkalmazás ÁTNEVEZÉSE opcióhoz</string>
     <string name="hidden_apps_message">Megjegyzés: A rejtett alkalmazások megtalálásához érintse meg az \"Klaid\" elemet ennek a beállítás oldalnak a tetején.\n\nTöbb részlet elérhető a Névjegy oldalon.</string>
@@ -116,14 +116,14 @@
     <string name="swipe_left_app_disabled">Balra simítva indítható alkalmazás letiltva</string>
     <string name="swipe_right_app_disabled">Jobbra simítva indítható alkalmazás letiltva</string>
     <string name="your_wallpaper_will_update_shortly">A háttérkép hamarosan frissülni fog</string>
-    <string name="klaid_is_not_default_launcher">Az Klaid nem az alapértelmezett indító.\nA napi háttérkép frissítés sikertelen lehet.</string>
+    <string name="olauncher_is_not_default_launcher">Az Klaid nem az alapértelmezett indító.\nA napi háttérkép frissítés sikertelen lehet.</string>
     <string name="long_press_to_enable">Hosszan nyomva tartás az engedélyezéshez</string>
     <string name="no_hidden_apps">Nincsenek rejtett alkalmazások</string>
     <string name="hidden_apps">Rejtett alkalmazások</string>
     <string name="adapter_show">Megjelenítés</string>
     <string name="adapter_hide">Elrejtés</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">Ön használja a telefonját, vagy a telefonja használja Önt?</string>
-    <string name="about_klaid">Névjegy és GYIK</string>
+    <string name="about_olauncher">Névjegy és GYIK</string>
     <string name="screen_time">Képernyőidő</string>
     <string name="learn_more">Tudjon meg többet</string>
     <string name="did_you_know">Tudta?</string>

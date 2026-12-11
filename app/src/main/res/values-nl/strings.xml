@@ -53,7 +53,7 @@
     <string name="system_default">Systeem</string>
     <string name="dark">Donker</string>
     <string name="light">Licht</string>
-    <string name="welcome_to_klaid_settings">Welkom bij de instellingen!
+    <string name="welcome_to_olauncher_settings">Welkom bij de instellingen!
         \n\nOnthoud, als je vragen hebt, heeft onze Over-pagina het antwoord.</string>
     <string name="rate_us_message">Hoi, je zult dit bericht niet meer zien.
         \n\nAls je Klaid nuttig vindt, zou je dan een 5-sterren beoordeling willen achterlaten? Het zou veel voor ons betekenen. Dank je!</string>
@@ -70,8 +70,8 @@
     <string name="wallpaper_message">Klaid biedt dagelijks mooie nieuwe achtergronden. Geef je startscherm iedere dag een frisse nieuwe look, gratis!
         \n\nWil je het proberen?</string>
     <string name="accessibility_service_description">De toegankelijkheidstoestemming is vereist om het gebaar dubbel tikken om te vergrendelen mogelijk te maken. Gegevens die Klaid via deze service verkrijgt, verlaten je apparaat niet.</string>
-    <string name="support_klaid_for_free">Steun Klaid gratis door onze Amazon-affiliatelink te gebruiken.</string>
-    <string name="support_klaid_message">Elke keer dat je iets koopt via onze link, ontvangen wij een kleine commissie. Bewaar de link en gebruik deze wanneer je online winkelt.\nDank je!</string>
+    <string name="support_olauncher_for_free">Steun Klaid gratis door onze Amazon-affiliatelink te gebruiken.</string>
+    <string name="support_olauncher_message">Elke keer dat je iets koopt via onze link, ontvangen wij een kleine commissie. Bewaar de link en gebruik deze wanneer je online winkelt.\nDank je!</string>
     <string name="open">Link openen</string>
     <string name="copy">Kopiëren</string>
     <string name="close">Sluiten</string>
@@ -82,7 +82,7 @@
     <string name="date_only">Alleen datum</string>
     <string name="bottom_on">Onder: Aan</string>
     <string name="bottom_off">Onder: Uit</string>
-    <string name="please_set_klaid_as_default_first">Stel Klaid eerst in als standaard</string>
+    <string name="please_set_olauncher_as_default_first">Stel Klaid eerst in als standaard</string>
     <string name="affiliate">Affiliate</string>
     <string name="tip_start_typing_for_rename">Tip: Begin met typen om een app te hernoemen</string>
     <string name="hidden_apps_message">Opmerking: Tik bovenaan deze instellingenpagina op \'Klaid\' om je verborgen apps te vinden.\n\nMeer informatie is beschikbaar op onze Over-pagina.</string>
@@ -116,14 +116,14 @@
     <string name="swipe_left_app_disabled">Veeg links-app uitgeschakeld</string>
     <string name="swipe_right_app_disabled">Veeg rechts-app uitgeschakeld</string>
     <string name="your_wallpaper_will_update_shortly">Je achtergrond wordt binnenkort bijgewerkt</string>
-    <string name="klaid_is_not_default_launcher">Klaid is niet de standaard launcher. Achtergrondupdate zal mislukken.</string>
+    <string name="olauncher_is_not_default_launcher">Klaid is niet de standaard launcher. Achtergrondupdate zal mislukken.</string>
     <string name="long_press_to_enable">Lang indrukken om in te schakelen</string>
     <string name="no_hidden_apps">Geen verborgen apps</string>
     <string name="hidden_apps">Verborgen apps</string>
     <string name="adapter_show">Toon</string>
     <string name="adapter_hide">Verbergen</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">Gebruik je je telefoon, of gebruikt je telefoon jou?</string>
-    <string name="about_klaid">Over en veelgestelde vragen</string>
+    <string name="about_olauncher">Over en veelgestelde vragen</string>
     <string name="screen_time">Schermtijd</string>
     <string name="learn_more">Meer informatie</string>
     <string name="did_you_know">Wist je dat?</string>

@@ -53,7 +53,7 @@
     <string name="system_default">Σύστημα</string>
     <string name="dark">Σκούρο</string>
     <string name="light">Ανοιχτόχρωμο</string>
-    <string name="welcome_to_klaid_settings">Καλώς ήρθατε στις ρυθμίσεις!
+    <string name="welcome_to_olauncher_settings">Καλώς ήρθατε στις ρυθμίσεις!
         \n\nΘυμηθείτε, αν έχετε οποιεσδήποτε ερωτήσεις, η σελίδα Σχετικά έχει την απάντηση.</string>
     <string name="rate_us_message">Γεια σας, δεν θα ξαναδείτε αυτό το μήνυμα.
         \n\nΑν βρίσκετε το Klaid χρήσιμο, θα μπορούσατε να αφήσετε μια αξιολόγηση 5 αστέρων; Θα σημαίνει πολλά για εμάς. Ευχαριστούμε!</string>
@@ -69,8 +69,8 @@
     <string name="wallpaper_message">Το Klaid προσφέρει καθημερινά όμορφες νέες ταπετσαρίες. Δώστε στην αρχική σας οθόνη μια νέα εμφάνιση κάθε μέρα, δωρεάν!
         \n\nΘέλετε να το δοκιμάσετε;</string>
     <string name="accessibility_service_description">Η άδεια προσβασιμότητας απαιτείται για την ενεργοποίηση της χειρονομίας - διπλό πάτημα για κλείδωμα. Κανένα δεδομένο που αποκτάται από το Klaid μέσω αυτής της υπηρεσίας δεν εγκαταλείπει τη συσκευή σας.</string>
-    <string name="support_klaid_for_free">Υποστηρίξτε το Klaid δωρεάν χρησιμοποιώντας τον σύνδεσμο συνεργάτη μας στο Amazon.</string>
-    <string name="support_klaid_message">Κάθε φορά που αγοράζετε κάτι μέσω του συνδέσμου μας, λαμβάνουμε μια μικρή προμήθεια. Αποθηκεύστε τον σύνδεσμο και χρησιμοποιήστε τον όποτε κάνετε αγορές online.\nΕυχαριστούμε!</string>
+    <string name="support_olauncher_for_free">Υποστηρίξτε το Klaid δωρεάν χρησιμοποιώντας τον σύνδεσμο συνεργάτη μας στο Amazon.</string>
+    <string name="support_olauncher_message">Κάθε φορά που αγοράζετε κάτι μέσω του συνδέσμου μας, λαμβάνουμε μια μικρή προμήθεια. Αποθηκεύστε τον σύνδεσμο και χρησιμοποιήστε τον όποτε κάνετε αγορές online.\nΕυχαριστούμε!</string>
     <string name="open">Άνοιγμα συνδέσμου</string>
     <string name="copy">Αντιγραφή</string>
     <string name="close">Κλείσιμο</string>
@@ -81,7 +81,7 @@
     <string name="date_only">Μόνο ημερομηνία</string>
     <string name="bottom_on">Κάτω: Ενεργό</string>
     <string name="bottom_off">Κάτω: Ανενεργό</string>
-    <string name="please_set_klaid_as_default_first">Ορίστε πρώτα το Klaid ως προεπιλογή</string>
+    <string name="please_set_olauncher_as_default_first">Ορίστε πρώτα το Klaid ως προεπιλογή</string>
     <string name="affiliate">Συνεργάτης</string>
     <string name="tip_start_typing_for_rename">Συμβουλή: Ξεκινήστε να πληκτρολογείτε για επιλογή ΜΕΤΟΝΟΜΑΣΙΑΣ εφαρμογής</string>
     <string name="hidden_apps_message">Σημείωση: Πατήστε στο \'Klaid\' στην κορυφή αυτής της σελίδας Ρυθμίσεων για να βρείτε τις κρυφές εφαρμογές σας.\n\nΠερισσότερες λεπτομέρειες διαθέσιμες στη σελίδα Σχετικά.</string>
@@ -115,14 +115,14 @@
     <string name="swipe_left_app_disabled">Απενεργοποιήθηκε η εφαρμογή σε σύρσιμο αριστερά</string>
     <string name="swipe_right_app_disabled">Απενεργοποιήθηκε η εφαρμογή σε σύρσιμο δεξιά</string>
     <string name="your_wallpaper_will_update_shortly">Η ταπετσαρία σας θα ενημερωθεί σύντομα</string>
-    <string name="klaid_is_not_default_launcher">Το Klaid δεν είναι προεπιλεγμένο. Η ενημέρωση ταπετσαρίας θα αποτύχει.</string>
+    <string name="olauncher_is_not_default_launcher">Το Klaid δεν είναι προεπιλεγμένο. Η ενημέρωση ταπετσαρίας θα αποτύχει.</string>
     <string name="long_press_to_enable">Παρατεταμένο πάτημα για ενεργοποίηση</string>
     <string name="no_hidden_apps">Καμία κρυφή εφαρμογή</string>
     <string name="hidden_apps">Κρυφές εφαρμογές</string>
     <string name="adapter_show">Εμφάνιση</string>
     <string name="adapter_hide">Απόκρυψη</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">Χρησιμοποιείτε το τηλέφωνό σας ή το τηλέφωνο χρησιμοποιεί εσάς;</string>
-    <string name="about_klaid">Σχετικά και Συχνές Ερωτήσεις</string>
+    <string name="about_olauncher">Σχετικά και Συχνές Ερωτήσεις</string>
     <string name="screen_time">Χρόνος οθόνης</string>
     <string name="learn_more">Μάθετε περισσότερα</string>
     <string name="did_you_know">Το γνωρίζατε;</string>

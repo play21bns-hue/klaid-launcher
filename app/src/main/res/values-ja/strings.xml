@@ -19,7 +19,7 @@
 
     <string name="tip_start_typing_for_rename">ヒント: 入力を開始するとアプリの名前変更オプションが表示されます</string>
     <string name="your_wallpaper_will_update_shortly">壁紙は間もなく更新されます</string>
-    <string name="klaid_is_not_default_launcher">Klaid はデフォルトのランチャーではありません。壁紙の更新は失敗します。</string>
+    <string name="olauncher_is_not_default_launcher">Klaid はデフォルトのランチャーではありません。壁紙の更新は失敗します。</string>
     <string name="long_press_to_enable">長押しして有効にします</string>
     <string name="no_hidden_apps">非表示のアプリはありません</string>
     <string name="hidden_apps">非表示のアプリ</string>
@@ -86,7 +86,7 @@
     <string name="system_default">システム</string>
     <string name="dark">ダーク</string>
     <string name="light">ライト</string>
-    <string name="welcome_to_klaid_settings">設定へようこそ！\n\n質問がある場合は、「アプリについて」ページに答えがあります。</string>
+    <string name="welcome_to_olauncher_settings">設定へようこそ！\n\n質問がある場合は、「アプリについて」ページに答えがあります。</string>
     <string name="rate_us_message">こんにちは、このメッセージは二度と表示されません。\n\nKlaid が役に立っているなら、5 つ星のレビューを残していただけませんか？ 私たちにとって大きな励みになります。ありがとうございます！</string>
     <string name="share_message">皆さんの助けが必要です！ Klaid とその良さを誰もが知るべきだと考えていますが、私たちだけでは実現できません。\n\nKlaid を友人、家族、フォロワーと共有していただけませんか？ ご支援ありがとうございます！ ❤</string>
     <string name="keyboard_message">こんにちは、キーボードは Klaid でアプリを見つけて起動する最も速い方法です。あと数日間オンにしたままにして、それから判断していただけませんか？\n\n選択は常にあなた次第です。</string>
@@ -99,8 +99,8 @@
     <string name="wallpaper_message">Klaidは毎日美しい新しい壁紙を提供します。毎日ホーム画面に新しい外観を無料で提供！
         \n\n試してみますか？</string>
     <string name="accessibility_service_description">ダブルタップでロックのジェスチャーを有効にするには、ユーザー補助の権限が必要です。このサービスを通じて Klaid が取得したデータがデバイスの外に出ることはありません。</string>
-    <string name="support_klaid_for_free">Amazon アフィリエイト リンクを使用して、Klaid を無料でサポートしてください。</string>
-    <string name="support_klaid_message">リンクを使って何かを購入していただくたびに、私たちは少額の手数料を受け取ります。リンクを保存して、オンラインショッピングの際にご利用ください。\nありがとうございます！</string>
+    <string name="support_olauncher_for_free">Amazon アフィリエイト リンクを使用して、Klaid を無料でサポートしてください。</string>
+    <string name="support_olauncher_message">リンクを使って何かを購入していただくたびに、私たちは少額の手数料を受け取ります。リンクを保存して、オンラインショッピングの際にご利用ください。\nありがとうございます！</string>
     <string name="open">リンクを開く</string>
     <string name="copy">コピー</string>
     <string name="close">閉じる</string>
@@ -111,7 +111,7 @@
     <string name="date_only">日付のみ</string>
     <string name="bottom_on">下: オン</string>
     <string name="bottom_off">下: オフ</string>
-    <string name="please_set_klaid_as_default_first">まず Klaid をデフォルトのランチャーとして設定してください</string>
+    <string name="please_set_olauncher_as_default_first">まず Klaid をデフォルトのランチャーとして設定してください</string>
     <string name="affiliate">アフィリエイト</string>
     <string name="app_not_found">アプリが見つかりません</string>
     <string name="unable_to_launch_app">アプリを起動できません</string>
@@ -122,7 +122,7 @@
     <string name="screen_time">スクリーンタイム</string>
     <string name="swipe_right_app_disabled">右スワイプアプリを無効にしました</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">あなたは電話を使っていますか、それともあなたの電話があなたを使っていますか？</string>
-    <string name="about_klaid">アプリについてと FAQ</string>
+    <string name="about_olauncher">アプリについてと FAQ</string>
     <string name="learn_more">もっと詳しく知る</string>
     <string name="did_you_know">知っていましたか？</string>
     <string name="leave_a_review">レビューを残す</string>

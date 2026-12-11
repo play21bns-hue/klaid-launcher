@@ -54,7 +54,7 @@
     <string name="system_default">Sistema</string>
     <string name="dark">Scuro</string>
     <string name="light">Chiaro</string>
-    <string name="welcome_to_klaid_settings">Benvenuto nelle impostazioni!
+    <string name="welcome_to_olauncher_settings">Benvenuto nelle impostazioni!
         \n\nRicorda, se hai domande, la nostra pagina Informazioni ha la risposta.</string>
     <string name="rate_us_message">Ciao, non vedrai più questo messaggio.\n\nSe trovi utile Klaid, potresti lasciare una recensione a 5 stelle? Significherebbe moltissimo per noi. Grazie!</string>
     <string name="share_message">Abbiamo bisogno del tuo aiuto! Crediamo che tutti dovrebbero conoscere Klaid e i suoi vantaggi, ma non possiamo farcela da soli.\n\nPotresti condividere Klaid con amici, familiari e follower? Grazie per il tuo supporto! ❤</string>
@@ -67,8 +67,8 @@
     <string name="wallpaper_message">Klaid offre bellissimi sfondi nuovi ogni giorno. Dai un aspetto fresco alla tua schermata principale ogni giorno, gratuitamente!
         \n\nVuoi provarlo?</string>
     <string name="accessibility_service_description">L\'autorizzazione di accessibilità è necessaria per abilitare il gesto Doppio tocco per bloccare. Qualsiasi dato acquisito da Klaid tramite questo servizio non lascerà il tuo dispositivo.</string>
-    <string name="support_klaid_for_free">Supporta Klaid gratuitamente utilizzando il nostro link di affiliazione su Amazon.</string>
-    <string name="support_klaid_message">Ogni volta che acquisti qualcosa utilizzando il nostro link, riceviamo una piccola commissione. Salva il link e usalo ogni volta che fai acquisti online.\nGrazie!</string>
+    <string name="support_olauncher_for_free">Supporta Klaid gratuitamente utilizzando il nostro link di affiliazione su Amazon.</string>
+    <string name="support_olauncher_message">Ogni volta che acquisti qualcosa utilizzando il nostro link, riceviamo una piccola commissione. Salva il link e usalo ogni volta che fai acquisti online.\nGrazie!</string>
     <string name="open">Apri link</string>
     <string name="copy">Copia</string>
     <string name="close">Chiudi</string>
@@ -79,7 +79,7 @@
     <string name="date_only">Solo data</string>
     <string name="bottom_on">In basso: acceso</string>
     <string name="bottom_off">In basso: spento</string>
-    <string name="please_set_klaid_as_default_first">Imposta prima Klaid come launcher predefinito</string>
+    <string name="please_set_olauncher_as_default_first">Imposta prima Klaid come launcher predefinito</string>
     <string name="affiliate">Affiliazione</string>
     <string name="tip_start_typing_for_rename">Suggerimento: inizia a digitare per RINOMINARE l\'app</string>
     <string name="hidden_apps_message">Nota: tocca \'Klaid\' nella parte superiore di questa pagina Impostazioni per trovare le tue app nascoste.\n\nUlteriori dettagli sono disponibili nella nostra pagina Informazioni.</string>
@@ -113,14 +113,14 @@
     <string name="swipe_left_app_disabled">App scorrimento a sinistra disabilitata</string>
     <string name="swipe_right_app_disabled">App scorrimento a destra disabilitata</string>
     <string name="your_wallpaper_will_update_shortly">Lo sfondo verrà aggiornato a breve</string>
-    <string name="klaid_is_not_default_launcher">Klaid non è il programma di avvio predefinito.\nL\'aggiornamento giornaliero dello sfondo potrebbe non riuscire.</string>
+    <string name="olauncher_is_not_default_launcher">Klaid non è il programma di avvio predefinito.\nL\'aggiornamento giornaliero dello sfondo potrebbe non riuscire.</string>
     <string name="long_press_to_enable">Premere a lungo per abilitare</string>
     <string name="no_hidden_apps">Nessuna app nascosta</string>
     <string name="hidden_apps">App nascoste</string>
     <string name="adapter_show">Mostra</string>
     <string name="adapter_hide">Nascondi</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">Stai usando il tuo telefono, o è il tuo telefono che sta usando te?</string>
-    <string name="about_klaid">Info e FAQ</string>
+    <string name="about_olauncher">Info e FAQ</string>
     <string name="learn_more">Scopri di più</string>
     <string name="screen_time">Tempo di schermo</string>
     <string name="did_you_know">Lo sapevi?</string>

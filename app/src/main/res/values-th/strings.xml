@@ -53,7 +53,7 @@
     <string name="system_default">ระบบ</string>
     <string name="dark">มืด</string>
     <string name="light">สว่าง</string>
-    <string name="welcome_to_klaid_settings">ยินดีต้อนรับสู่การตั้งค่า!
+    <string name="welcome_to_olauncher_settings">ยินดีต้อนรับสู่การตั้งค่า!
         \n\nโปรดจำไว้ว่าหากคุณมีคำถามใดๆ หน้าเกี่ยวกับเรามีคำตอบให้คุณ</string>
     <string name="rate_us_message">สวัสดี คุณจะไม่เห็นข้อความนี้อีก
         \n\nหากคุณพบว่า Klaid มีประโยชน์ คุณช่วยให้คะแนนรีวิว 5 ดาวได้ไหม มันจะมีความหมายมากสำหรับเรา ขอบคุณ!</string>
@@ -69,8 +69,8 @@
     <string name="wallpaper_message">Klaid มอบวอลเปเปอร์ใหม่ที่สวยงามให้ทุกวัน ให้หน้าจอหลักของคุณมีลุคใหม่ทุกวันโดยไม่เสียค่าใช้จ่าย!
         \n\nอยากลองไหม</string>
     <string name="accessibility_service_description">จำเป็นต้องมีสิทธิ์การเข้าถึงเพื่อเปิดใช้งานท่าทาง - แตะสองครั้งเพื่อล็อก ข้อมูลใดๆ ที่ Klaid ได้รับผ่านบริการนี้จะไม่ออกจากอุปกรณ์ของคุณ</string>
-    <string name="support_klaid_for_free">สนับสนุน Klaid ได้ฟรีโดยใช้ลิงก์พันธมิตร Amazon ของเรา</string>
-    <string name="support_klaid_message">ทุกครั้งที่คุณซื้อสินค้าผ่านลิงก์ของเรา เราจะได้รับค่าคอมมิชชันเล็กน้อย โปรดบันทึกลิงก์นี้ไว้และใช้เมื่อคุณซื้อของออนไลน์\nขอบคุณ!</string>
+    <string name="support_olauncher_for_free">สนับสนุน Klaid ได้ฟรีโดยใช้ลิงก์พันธมิตร Amazon ของเรา</string>
+    <string name="support_olauncher_message">ทุกครั้งที่คุณซื้อสินค้าผ่านลิงก์ของเรา เราจะได้รับค่าคอมมิชชันเล็กน้อย โปรดบันทึกลิงก์นี้ไว้และใช้เมื่อคุณซื้อของออนไลน์\nขอบคุณ!</string>
     <string name="open">เปิดลิงก์</string>
     <string name="copy">คัดลอก</string>
     <string name="close">ปิด</string>
@@ -81,7 +81,7 @@
     <string name="date_only">วันที่เท่านั้น</string>
     <string name="bottom_on">ด้านล่าง: เปิด</string>
     <string name="bottom_off">ด้านล่าง: ปิด</string>
-    <string name="please_set_klaid_as_default_first">โปรดตั้งค่า Klaid เป็นค่าเริ่มต้นก่อน</string>
+    <string name="please_set_olauncher_as_default_first">โปรดตั้งค่า Klaid เป็นค่าเริ่มต้นก่อน</string>
     <string name="affiliate">พันธมิตร</string>
     <string name="tip_start_typing_for_rename">เคล็ดลับ: เริ่มพิมพ์เพื่อดูตัวเลือกเปลี่ยนชื่อแอป</string>
     <string name="hidden_apps_message">หมายเหตุ: แตะที่ \'Klaid\' ที่ด้านบนของหน้าการตั้งค่านี้เพื่อค้นหาแอปที่ซ่อนอยู่\n\nดูรายละเอียดเพิ่มเติมได้ที่หน้าเกี่ยวกับเรา</string>
@@ -115,14 +115,14 @@
     <string name="swipe_left_app_disabled">ปิดใช้งานแอปเมื่อปัดซ้ายแล้ว</string>
     <string name="swipe_right_app_disabled">ปิดใช้งานแอปเมื่อปัดขวาแล้ว</string>
     <string name="your_wallpaper_will_update_shortly">วอลเปเปอร์ของคุณจะอัปเดตในไม่ช้า</string>
-    <string name="klaid_is_not_default_launcher">Klaid ไม่ใช่ตัวเปิดใช้งานเริ่มต้น การอัปเดตวอลเปเปอร์จะล้มเหลว</string>
+    <string name="olauncher_is_not_default_launcher">Klaid ไม่ใช่ตัวเปิดใช้งานเริ่มต้น การอัปเดตวอลเปเปอร์จะล้มเหลว</string>
     <string name="long_press_to_enable">กดค้างเพื่อเปิดใช้งาน</string>
     <string name="no_hidden_apps">ไม่มีแอปที่ซ่อนอยู่</string>
     <string name="hidden_apps">แอปที่ซ่อนอยู่</string>
     <string name="adapter_show">แสดง</string>
     <string name="adapter_hide">ซ่อน</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">คุณกำลังใช้โทรศัพท์ของคุณ หรือโทรศัพท์กำลังใช้คุณ?</string>
-    <string name="about_klaid">เกี่ยวกับเราและคำถามที่พบบ่อย</string>
+    <string name="about_olauncher">เกี่ยวกับเราและคำถามที่พบบ่อย</string>
     <string name="screen_time">เวลาหน้าจอ</string>
     <string name="learn_more">เรียนรู้เพิ่มเติม</string>
     <string name="did_you_know">คุณรู้หรือไม่?</string>

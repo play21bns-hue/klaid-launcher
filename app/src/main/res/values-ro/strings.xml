@@ -53,7 +53,7 @@
     <string name="system_default">Sistem</string>
     <string name="dark">Întunecat</string>
     <string name="light">Luminos</string>
-    <string name="welcome_to_klaid_settings">Bine ai venit în setări!
+    <string name="welcome_to_olauncher_settings">Bine ai venit în setări!
         \n\nȚine minte, dacă ai întrebări, pagina Despre are răspunsul.</string>
     <string name="rate_us_message">Salut, nu vei mai vedea acest mesaj din nou.
         \n\nDacă găsești Klaid util, ai putea să ne lași o recenzie de 5 stele? Ar însemna enorm pentru noi. Mulțumim!</string>
@@ -69,8 +69,8 @@
     <string name="wallpaper_message">Klaid oferă fundaluri noi și frumoase zilnic, gratuit. Dă ecranului tău de start un aspect nou în fiecare zi, gratis!
         \n\nVrei să încerci?</string>
     <string name="accessibility_service_description">Permisiunea de accesibilitate este necesară pentru a activa gestul - atinge dublu pentru blocare. Niciun fel de date obținute de Klaid prin acest serviciu nu părăsesc dispozitivul tău.</string>
-    <string name="support_klaid_for_free">Sprijină Klaid gratuit folosind linkul nostru afiliat Amazon.</string>
-    <string name="support_klaid_message">De fiecare dată când cumperi ceva folosind linkul nostru, primim un mic comision. Te rugăm să salvezi linkul și să îl folosești ori de câte ori faci cumpărături online.\nMulțumim!</string>
+    <string name="support_olauncher_for_free">Sprijină Klaid gratuit folosind linkul nostru afiliat Amazon.</string>
+    <string name="support_olauncher_message">De fiecare dată când cumperi ceva folosind linkul nostru, primim un mic comision. Te rugăm să salvezi linkul și să îl folosești ori de câte ori faci cumpărături online.\nMulțumim!</string>
     <string name="open">Deschide linkul</string>
     <string name="copy">Copiază</string>
     <string name="close">Închide</string>
@@ -81,7 +81,7 @@
     <string name="date_only">Doar data</string>
     <string name="bottom_on">Jos: Activat</string>
     <string name="bottom_off">Jos: Dezactivat</string>
-    <string name="please_set_klaid_as_default_first">Te rugăm să setezi mai întâi Klaid ca implicit</string>
+    <string name="please_set_olauncher_as_default_first">Te rugăm să setezi mai întâi Klaid ca implicit</string>
     <string name="affiliate">Afiliat</string>
     <string name="tip_start_typing_for_rename">Sfat: Începe să tastezi pentru opțiunea de REDENUMIRE aplicație</string>
     <string name="hidden_apps_message">Notă: Atinge \'Klaid\' în partea de sus a acestei pagini de setări pentru a găsi aplicațiile tale ascunse.\n\nMai multe detalii sunt disponibile pe pagina noastră Despre.</string>
@@ -115,14 +115,14 @@
     <string name="swipe_left_app_disabled">Aplicație la glisare stânga dezactivată</string>
     <string name="swipe_right_app_disabled">Aplicație la glisare dreapta dezactivată</string>
     <string name="your_wallpaper_will_update_shortly">Fundalul tău se va actualiza în curând</string>
-    <string name="klaid_is_not_default_launcher">Klaid nu este implicit. Actualizarea fundalului va eșua.</string>
+    <string name="olauncher_is_not_default_launcher">Klaid nu este implicit. Actualizarea fundalului va eșua.</string>
     <string name="long_press_to_enable">Apasă lung pentru a activa</string>
     <string name="no_hidden_apps">Nicio aplicație ascunsă</string>
     <string name="hidden_apps">Aplicații ascunse</string>
     <string name="adapter_show">Afișează</string>
     <string name="adapter_hide">Ascunde</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">Îți folosești telefonul sau telefonul te folosește pe tine?</string>
-    <string name="about_klaid">Despre și întrebări frecvente</string>
+    <string name="about_olauncher">Despre și întrebări frecvente</string>
     <string name="screen_time">Timp pe ecran</string>
     <string name="learn_more">Află mai multe</string>
     <string name="did_you_know">Știai că?</string>

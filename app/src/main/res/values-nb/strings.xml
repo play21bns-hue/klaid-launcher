@@ -53,7 +53,7 @@
     <string name="system_default">System</string>
     <string name="dark">Mørk</string>
     <string name="light">Lys</string>
-    <string name="welcome_to_klaid_settings">Velkommen til innstillingene!
+    <string name="welcome_to_olauncher_settings">Velkommen til innstillingene!
         \n\nHusk at hvis du har spørsmål, finner du svar på vår Om-side.</string>
     <string name="rate_us_message">Hei, du vil ikke se denne meldingen igjen.
         \n\nHvis du synes Klaid er nyttig, kan du legge igjen en 5-stjerners vurdering? Det vil bety mye for oss. Takk!</string>
@@ -69,8 +69,8 @@
     <string name="wallpaper_message">Klaid tilbyr vakre nye bakgrunnsbilder daglig. Gi startskjermen din et nytt utseende hver dag, helt gratis!
         \n\nVil du prøve det?</string>
     <string name="accessibility_service_description">Tilgjengelighetstillatelsen kreves for å aktivere bevegelsen - dobbelttrykk for å låse. Ingen data hentet av Klaid via denne tjenesten forlater enheten din.</string>
-    <string name="support_klaid_for_free">Støtt Klaid gratis ved å bruke vår Amazon-partnerlenke.</string>
-    <string name="support_klaid_message">Hver gang du kjøper noe via lenken vår, får vi en liten provisjon. Lagre lenken og bruk den når du handler på nett.\nTakk!</string>
+    <string name="support_olauncher_for_free">Støtt Klaid gratis ved å bruke vår Amazon-partnerlenke.</string>
+    <string name="support_olauncher_message">Hver gang du kjøper noe via lenken vår, får vi en liten provisjon. Lagre lenken og bruk den når du handler på nett.\nTakk!</string>
     <string name="open">Åpne lenke</string>
     <string name="copy">Kopier</string>
     <string name="close">Lukk</string>
@@ -81,7 +81,7 @@
     <string name="date_only">Kun dato</string>
     <string name="bottom_on">Nederst: På</string>
     <string name="bottom_off">Nederst: Av</string>
-    <string name="please_set_klaid_as_default_first">Angi først Klaid som standard</string>
+    <string name="please_set_olauncher_as_default_first">Angi først Klaid som standard</string>
     <string name="affiliate">Partner</string>
     <string name="tip_start_typing_for_rename">Tips: Begynn å skrive for å få opp alternativet for å endre navn på appen</string>
     <string name="hidden_apps_message">Merk: Trykk på \'Klaid\' øverst på denne innstillingssiden for å finne de skjulte appene dine.\n\nFlere detaljer finnes på vår Om-side.</string>
@@ -115,14 +115,14 @@
     <string name="swipe_left_app_disabled">App ved sveip til venstre deaktivert</string>
     <string name="swipe_right_app_disabled">App ved sveip til høyre deaktivert</string>
     <string name="your_wallpaper_will_update_shortly">Bakgrunnsbildet ditt oppdateres snart</string>
-    <string name="klaid_is_not_default_launcher">Klaid er ikke standard. Oppdatering av bakgrunnsbilde vil mislykkes.</string>
+    <string name="olauncher_is_not_default_launcher">Klaid er ikke standard. Oppdatering av bakgrunnsbilde vil mislykkes.</string>
     <string name="long_press_to_enable">Langt trykk for å aktivere</string>
     <string name="no_hidden_apps">Ingen skjulte apper</string>
     <string name="hidden_apps">Skjulte apper</string>
     <string name="adapter_show">Vis</string>
     <string name="adapter_hide">Skjul</string>
     <string name="are_you_using_your_phone_or_is_your_phone_using_you">Bruker du telefonen din, eller bruker telefonen deg?</string>
-    <string name="about_klaid">Om og ofte stilte spørsmål</string>
+    <string name="about_olauncher">Om og ofte stilte spørsmål</string>
     <string name="screen_time">Skjermtid</string>
     <string name="learn_more">Les mer</string>
     <string name="did_you_know">Visste du det?</string>
