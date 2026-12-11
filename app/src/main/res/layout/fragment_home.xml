@@ -39,13 +39,15 @@
             style="@style/TextDefault"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:background="@drawable/pill_white"
             android:format12Hour="EEE, dd MMM"
             android:textAllCaps="true"
-            android:textColor="@color/burgundy"
+            android:textColor="#000000"
             android:fontFamily="sans-serif-condensed"
             android:letterSpacing="0.12"
             android:format24Hour="EEE, dd MMM"
-            android:paddingHorizontal="3dp"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="6dp"
             android:textSize="@dimen/date_size"
             tools:text="Thu, 30 Dec" />
 

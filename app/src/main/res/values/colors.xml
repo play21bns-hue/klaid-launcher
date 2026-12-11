@@ -3,7 +3,6 @@
     <color name="colorPrimary">@android:color/white</color>
     <color name="colorPrimaryDark">@android:color/darker_gray</color>
     <color name="colorAccent">#FFEB3B</color>
-    <color name="burgundy">#800020</color>
 
     <!--White-->
     <color name="white">#FFFFFF</color>
